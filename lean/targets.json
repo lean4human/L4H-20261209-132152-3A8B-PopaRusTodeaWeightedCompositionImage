@@ -24,6 +24,30 @@
           "value": "这一判据用每条纤维上的有限线性关系和线性映射商模中的一个类，刻画加权方程何时可解。"
         }
       },
+      "review": {
+        "boundary_cases": "Fibers may be empty or infinite. Weights may vanish, generate the zero ideal or generate the full ring. The same definitions apply to these cases.",
+        "correspondence": {
+          "conclusion": "The target says that ψ lies in the image if and only if every fiber satisfies kernel inclusion and the corresponding descended map has zero extension obstruction.",
+          "correspondence": "The target uses pointwise weighted evaluation, the fiber subtype, finite linear combinations, the lift through the kernel, the quotient-to-range equivalence and the quotient by the range of restriction.",
+          "definitions": "The operator is defined in §2, p. 8. The frozen manuscript specifies the coefficient combinations on each fiber, their image ideal, the descended map and the quotient of the module of linear maps by the restrictions.",
+          "hypotheses": "The frozen manuscript and Lean binders use a nonempty set, a commutative unital ring, a unital module, and arbitrary μ, ω and ψ.",
+          "reviewer": "site-review-VwHXxpnPXK5PQ-QKpXBJ5WbH3DFJJgy7SSPHr5m_w6M",
+          "scope": "The criterion covers both weight regimes in Question 7.2, their intersection and weights satisfying both good conditions. The formulation of the criterion is credited to TrureTuring.",
+          "source_statement": "arXiv:2611.28273v1, §7, p. 30, Question 7.2 asks what characterises the image of the weighted operator for noninvertible weights and for failure of (4)."
+        },
+        "dependencies": "The target uses Mathlib finite linear combinations, ranges, the quotient-to-range equivalence and restriction of linear maps. The fixed upstream proof uses classical choice to assemble fiber witnesses.",
+        "domains": "The source uses all functions on G and G². The target quantifies over all such data, all points t and all finite coefficient functions on the corresponding fiber.",
+        "evidence": {
+          "audit_sha256": "c36432dc74d44cf1c1ca312fb41399263e77013a3321b8a0f1942e598a7b4610",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e315355883c939bb3ae8ca465eba36b796a9652e7fc5b4808d51f4a8366d2ae3"
+        },
+        "nonvacuity": "On a singleton over ℤ with weight 2, the datum 2 is in the image while the datum 1 passes the finite-relation test and fails the extension condition.",
+        "preparer": "site-publication-c0f90103b92d5d42bfee8bdad69f8ca41b795f56",
+        "reviewer": "site-review-VwHXxpnPXK5PQ-QKpXBJ5WbH3DFJJgy7SSPHr5m_w6M",
+        "source_sha256": "4b0c26c48e5cd2afc4151d5cda9e012ceae91b4d49757b1acea26528f1749aa7",
+        "target_digest": "e49c3935a877e0012af0df1f404b28f0463b9a12fa4a2b68def103e0d7054c85"
+      },
       "source": {
         "authors": [
           "Dorian Popa",
@@ -36,7 +60,7 @@
         "revision": "c0f90103b92d5d42bfee8bdad69f8ca41b795f56",
         "sha256": "4b0c26c48e5cd2afc4151d5cda9e012ceae91b4d49757b1acea26528f1749aa7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e49c3935a877e0012af0df1f404b28f0463b9a12fa4a2b68def103e0d7054c85"
     }
   }
