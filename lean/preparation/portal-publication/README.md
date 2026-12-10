@@ -26,3 +26,26 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     Let $G$ be a nonempty set, $R$ a commutative ring with identity, and $H$ a unital $R$-module. The operation $\mu\colon G^2\to G$ and the weight $\omega\colon G^2\to R$ are arbitrary. This includes noninvertible and zero weights, weights that fail the multiplicative cocycle identity (4), and weights with both properties.
+
+## Source attribution
+
+Authors: Dorian Popa, Mircea Dan Rus, Constantin-Cosmin Todea
+
+Location: Section 7, p. 30, Question 7.2, the image when the weights take noninvertible values or fail equation (4).
+
+Popa, Rus, and Todea pose Question 7.2. Their Lemma 6.12 uses pointwise invertibility for division and uses (4) to transfer the cocycle identity. TrureTuring gives the finite-relation and ideal-extension criterion for arbitrary operations and weights, recorded in its dossier and formalized in D5.S3.LinearAlgebra.LinearMap.PopaRusTodeaWeightedImage.mem_range_iff_fiber_obstructions.
+
+Popa、Rus 与 Todea 在问题 7.2 中提出此问。原文引理 6.12 用逐点可逆性除去权重，并用式 (4) 转换余循环恒等式。TrureTuring 的题档给出任意运算和权重下的有限关系与理想延拓判据，形式化声明为 D5.S3.LinearAlgebra.LinearMap.PopaRusTodeaWeightedImage.mem_range_iff_fiber_obstructions。
+
+Previous manuscript commit: `c0f90103b92d5d42bfee8bdad69f8ca41b795f56`
+
+## 中文题面
+
+在所有函数 $f\colon G\to H$ 上定义加权复合算子
+$$W(f)(p)=\omega(p)\cdot f(\mu(p))\qquad (p\in G^2).$$
+给定 $\psi\colon G^2\to H$，证明以下关于 $\psi\in\operatorname{im} W$ 的判据。对每个 $t\in G$，令 $F_t=\{p\in G^2\mid\mu(p)=t\}$。对 $R$ 上的有限支撑系数族 $c=(c_p)_{p\in F_t}$，令
+$$a_t(c)=\sum_{p\in F_t}c_p\omega(p),\qquad b_t(c)=\sum_{p\in F_t}c_p\cdot\psi(p).$$
+令 $I_t=\operatorname{im}a_t$ 为 $F_t$ 上的权重生成的理想。则 $\psi\in\operatorname{im} W$ 当且仅当每个 $t\in G$ 都满足以下两个条件。
+
+1. $\ker a_t\subseteq\ker b_t$，从而规则 $\alpha_t(a_t(c))=b_t(c)$ 给出一个 $R$-线性映射 $\alpha_t\colon I_t\to H$。
+2. $\alpha_t$ 在商模 $\operatorname{Hom}_R(I_t,H)/\operatorname{im}(\mathrm{res}_t)$ 中的类为零，其中 $\mathrm{res}_t\colon\operatorname{Hom}_R(R,H)\to\operatorname{Hom}_R(I_t,H)$ 是沿包含映射 $I_t\hookrightarrow R$ 取限制。
