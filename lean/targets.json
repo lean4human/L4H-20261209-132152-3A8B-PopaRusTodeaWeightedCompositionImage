@@ -33,11 +33,11 @@
         "locator": "Section 7, p. 30, Question 7.2, the image when the weights take noninvertible values or fail equation (4).",
         "path": "README.md",
         "prior_credit": "Popa, Rus, and Todea pose Question 7.2. Their Lemma 6.12 uses pointwise invertibility for division and uses (4) to transfer the cocycle identity. TrureTuring gives the finite-relation and ideal-extension criterion for arbitrary operations and weights, recorded in its dossier and formalized in D5.S3.LinearAlgebra.LinearMap.PopaRusTodeaWeightedImage.mem_range_iff_fiber_obstructions.\n\nPopa、Rus 与 Todea 在问题 7.2 中提出此问。原文引理 6.12 用逐点可逆性除去权重，并用式 (4) 转换余循环恒等式。TrureTuring 的题档给出任意运算和权重下的有限关系与理想延拓判据，形式化声明为 D5.S3.LinearAlgebra.LinearMap.PopaRusTodeaWeightedImage.mem_range_iff_fiber_obstructions。",
-        "revision": "c0f90103b92d5d42bfee8bdad69f8ca41b795f56",
-        "sha256": "4b0c26c48e5cd2afc4151d5cda9e012ceae91b4d49757b1acea26528f1749aa7"
+        "revision": "6fe9653351aec6422b61bd4c6930bfe3e85c46df",
+        "sha256": "c2cee9b8f1aed9f099a19a9dcd52bff6bbc18a67c8b87ddcdbafef6ab4c368a1"
       },
       "state": "preparing",
-      "target_digest": "e49c3935a877e0012af0df1f404b28f0463b9a12fa4a2b68def103e0d7054c85"
+      "target_digest": "2391287d4cd11542369a51987b83e7dbc316ee16df2e5423daa6b46ec901f68b"
     }
   }
 }
