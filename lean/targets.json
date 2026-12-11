@@ -24,6 +24,30 @@
           "value": "这一判据用每条纤维上的有限线性关系和线性映射商模中的一个类，刻画加权方程何时可解。"
         }
       },
+      "review": {
+        "boundary_cases": "Empty fibers impose no constraint. All-zero weights force zero data on their fiber, and a unit in the fiber makes its coefficient ideal the whole ring.",
+        "correspondence": {
+          "conclusion": "The datum belongs to the operator image exactly when every fiber has finite-relation descent and a vanishing class modulo maps obtained by restriction from the ring.",
+          "correspondence": "The README and both localized statements give the same criterion. The Lean range, Finsupp maps, quotient-kernel descent, and quotient by the range of precomposition encode its successive clauses.",
+          "definitions": "The operator is weighted pointwise evaluation at the binary-operation value. Its fibers index the finite coefficient maps, the generated ideal, and the restriction quotient.",
+          "hypotheses": "The data are a nonempty set, a commutative ring with identity, a unital module, an arbitrary binary operation, an arbitrary weight, and an arbitrary two-variable datum.",
+          "reviewer": "site-review-fpypG4kBIjd4xRap7dX_nvBSpR2e-kHvfOXY6DNY9Ko",
+          "scope": "The answer covers nonunit weights, failure of (4), and the intersection. It permits arbitrary operations, and hence includes the semigroup setting discussed around Lemma 6.12.",
+          "source_statement": "Section 7, p. 30, Question 7.2 asks what characterizes the image when a weight takes noninvertible values or fails equation (4). The frozen answer uses the criterion recorded in the TrureTuring dossier."
+        },
+        "dependencies": "The Target defines the proposition with Mathlib linear maps, finitely supported linear combinations, ideals, and submodule quotients. The prepared proof cites the fixed TrureTuring declaration.",
+        "domains": "The product of G with itself indexes coordinates, G indexes fibers, R indexes scalar coefficients, and H contains the data and all function values.",
+        "evidence": {
+          "audit_sha256": "9d9ded009c303269278acbc23fc02e8c78576029637f07aedf3ce93af6bd5554",
+          "owner_pull_request": 2,
+          "proposal_sha256": "463392f8fbcb7cb514eb553a3f437547fbb4d01996978390f2a455cb19a1500d"
+        },
+        "nonvacuity": "The dossier records a singleton with R = H = ℤ, weight two, and datum one. Finite relations hold there while the extension class is nonzero.",
+        "preparer": "site-publication-6fe9653351aec6422b61bd4c6930bfe3e85c46df",
+        "reviewer": "site-review-fpypG4kBIjd4xRap7dX_nvBSpR2e-kHvfOXY6DNY9Ko",
+        "source_sha256": "c2cee9b8f1aed9f099a19a9dcd52bff6bbc18a67c8b87ddcdbafef6ab4c368a1",
+        "target_digest": "2391287d4cd11542369a51987b83e7dbc316ee16df2e5423daa6b46ec901f68b"
+      },
       "source": {
         "authors": [
           "Dorian Popa",
@@ -36,7 +60,7 @@
         "revision": "6fe9653351aec6422b61bd4c6930bfe3e85c46df",
         "sha256": "c2cee9b8f1aed9f099a19a9dcd52bff6bbc18a67c8b87ddcdbafef6ab4c368a1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "2391287d4cd11542369a51987b83e7dbc316ee16df2e5423daa6b46ec901f68b"
     }
   }
